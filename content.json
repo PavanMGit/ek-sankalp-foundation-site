@@ -1,0 +1,218 @@
+{
+  "site": {
+    "name": "Ek Sankalp Foundation",
+    "tagline": "One resolve to bring health and education to those who need it most.",
+    "email": "eksankalpfoundation@gmail.com",
+    "phone": "+91 94500 29540",
+    "address": "Behind new era academy school, Near STP Chauraha, Gomtinagr vistar, 226028 Lucknow U.P.",
+    "mapEmbedUrl": "",
+    "footerText": "Ek Sankalp Foundation. All rights reserved.",
+    "bank": {
+      "accountName": "Ek Sankalp Foundation",
+      "bankName": "HDFC Bank",
+      "accountNumber": "50200057320050",
+      "ifsc": "HDFC0009175",
+      "branch": "Bharawara Crossing",
+      "upi": ""
+    },
+    "news": [
+      {
+        "id": "312210ac-5375-4cca-a844-1c38c34d121e",
+        "text": "Health camp",
+        "link": "",
+        "date": "2026-12-29T13:19:47.684Z"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "id": "90ab76a5-3763-4b93-bdcb-814306fbd827",
+      "slug": "",
+      "title": "Home",
+      "type": "home",
+      "menu": true,
+      "sections": [
+        {
+          "id": "a52b269c-9286-4c1e-a849-0fcafa441a2b",
+          "heading": "Welcome to Ek Sankalp Foundation",
+          "body": "We bring medical care and education to people in underserved areas. Join us and make a difference.",
+          "image": ""
+        },
+        {
+          "id": "8ff05066-395a-4559-ae97-c61e17384dea",
+          "heading": "Medical Help",
+          "body": "Health camps, medicines and treatment support for poor families.",
+          "image": ""
+        },
+        {
+          "id": "ae56a6cb-4c30-42e6-a53d-dd7390e122d7",
+          "heading": "Education",
+          "body": "Books, school support and learning opportunities for children who cannot afford them.",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "b5c6df5b-4256-43fc-834e-12155bdef985",
+      "slug": "our-goal",
+      "title": "Our Goal",
+      "type": "about",
+      "menu": true,
+      "sections": [
+        {
+          "id": "4c294a44-4e85-4e38-8eba-141465893c64",
+          "heading": "Vision",
+          "body": "A society where every poor person has access to medical care and education.",
+          "image": ""
+        },
+        {
+          "id": "31012f09-6dbe-402e-be3e-4e35a32ed65b",
+          "heading": "Mission",
+          "body": "Provide medication in poor areas and education too.",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "57f29503-f702-4789-ae20-620ac6465021",
+      "slug": "about-team",
+      "title": "About Team",
+      "type": "team",
+      "menu": true,
+      "sections": [],
+      "members": [
+        {
+          "id": "05e9e803-e8a5-45e0-a6af-c39e75aad66f",
+          "name": "Dr. Ashutosh Mishra",
+          "role": "director",
+          "photo": "/uploads/f4b4d3e4-417d-4b5f-8c55-31427641248e.webp",
+          "bio": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum.\n\nLorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum."
+        },
+        {
+          "id": "8b7fa99f-3dfc-456b-ba92-c8364cfbe6fd",
+          "name": "Dr. Suraj Mishra",
+          "role": "director",
+          "photo": "/uploads/b04b76cf-ada7-4646-847e-a0a4fd45ec7f.jpg",
+          "bio": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum.\n\nLorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum."
+        }
+      ]
+    },
+    {
+      "id": "2978a4ba-91cf-4626-87d3-063a8b59e8bb",
+      "slug": "gallery",
+      "title": "Gallery glimps",
+      "type": "gallery",
+      "menu": true,
+      "sections": []
+    },
+    {
+      "id": "318486ff-e4a6-4002-b672-e49a64356b32",
+      "slug": "donation",
+      "title": "Donation",
+      "type": "donation",
+      "menu": true,
+      "sections": [
+        {
+          "id": "4e3ea121-379c-46eb-a249-0d3648428f96",
+          "heading": "Support our work",
+          "body": "Your contribution helps us provide medicines and education. Please use the bank details below.",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "8cf59182-d653-41ad-8d1a-dbf54f669cb1",
+      "slug": "contact",
+      "title": "Contact",
+      "type": "contact",
+      "menu": true,
+      "sections": []
+    }
+  ],
+  "gallery": [
+    {
+      "id": "13850aba-d5f7-4ef3-9190-9a0c3debd5a8",
+      "name": "2026",
+      "months": [
+        {
+          "id": "9d1cae5c-765d-4f0c-8399-98bb4c88cbd6",
+          "name": "October",
+          "items": [
+            {
+              "id": "eeffa702-530f-4cc3-9bfc-f0ac8dd53b5c",
+              "type": "image",
+              "url": "/uploads/429dc37b-3da9-481c-a972-79bef2f9dc82.png",
+              "caption": ""
+            },
+            {
+              "id": "1ce3f7b2-9dd9-41ab-9642-c6e32ad5ed08",
+              "type": "image",
+              "url": "/uploads/de62134d-9121-4b25-8dba-87bff101f0d8.webp",
+              "caption": ""
+            },
+            {
+              "id": "6a1cda88-a930-4c37-8c3e-e934df62756a",
+              "type": "image",
+              "url": "/uploads/24f647a0-3aa7-4501-aba1-331890391338.png",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "id": "96df0ff1-bf8f-4b72-8b67-d4310df69ffe",
+          "name": "November",
+          "items": [
+            {
+              "id": "0193ea11-fd75-4250-b5ce-488df225c3f5",
+              "type": "image",
+              "url": "/uploads/b6a87040-f5e1-4540-bff1-1c2e2f569849.jpg",
+              "caption": ""
+            },
+            {
+              "id": "f7be47fe-c58b-4e4f-88e4-71cb37cc75fb",
+              "type": "image",
+              "url": "/uploads/383dfb14-1829-4d03-b61c-f75326f1cd42.jpg",
+              "caption": ""
+            },
+            {
+              "id": "4377de53-d2c3-496d-a064-1f9e3d6b18a8",
+              "type": "image",
+              "url": "/uploads/e3207bc4-ac16-42da-ae15-fe4df6123070.jpg",
+              "caption": ""
+            },
+            {
+              "id": "a3861ee6-f222-4c76-b9ab-490cd5312747",
+              "type": "image",
+              "url": "/uploads/50704eb2-7ba6-4520-bddc-9e7d6b3fb002.jpg",
+              "caption": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b0d078e2-76c8-4c8c-93f8-9ea4a4abc650",
+      "name": "2027",
+      "months": [
+        {
+          "id": "80f17a72-75f2-4160-9eb5-92e6e137bf6e",
+          "name": "December",
+          "items": [
+            {
+              "id": "5131728d-9f02-4582-9555-98bfe28231cc",
+              "type": "image",
+              "url": "/uploads/ac05d870-d580-48ca-b6ec-c0d130c92c75.jpg",
+              "caption": ""
+            },
+            {
+              "id": "073214f0-3b3d-4111-b941-2fded8b162c0",
+              "type": "image",
+              "url": "/uploads/004b263a-b6e1-4283-a393-e4b1884198be.jpg",
+              "caption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
