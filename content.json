@@ -33,22 +33,46 @@
       "menu": true,
       "sections": [
         {
-          "id": "a52b269c-9286-4c1e-a849-0fcafa441a2b",
-          "heading": "Welcome to Ek Sankalp Foundation",
-          "body": "We bring medical care and education to people in underserved areas. Join us and make a difference.!",
-          "image": ""
+          "id": "7ee4c7d0-6bdc-4f68-ad7a-80084fe28718",
+          "heading": "Who we are",
+          "body": "Ek Sankalp Foundation is a not-for-profit company established under Section 8 of the Companies Act, 2013. Our registered office is in Uttar Pradesh and our work is meant for people across India.\n\n\"Ek Sankalp\" means \"one resolve\": a single promise that no one should go without medical care or the chance to learn only because they cannot afford it.",
+          "image": "",
+          "icon": "❤️"
         },
         {
-          "id": "8ff05066-395a-4559-ae97-c61e17384dea",
-          "heading": "Medical Help",
-          "body": "Health camps, medicines and treatment support for poor families.",
-          "image": ""
+          "id": "8be80615-9d5e-4c99-83f4-c13930e7f587",
+          "heading": "Medical help for those in need",
+          "body": "Illness can push a poor family into deeper hardship. We work to provide money and essential support for living and medical aid to the needy sections of society, with a focus on poor and underserved areas where help is hardest to find.",
+          "image": "",
+          "icon": "🩺"
         },
         {
-          "id": "ae56a6cb-4c30-42e6-a53d-dd7390e122d7",
-          "heading": "Education",
-          "body": "Books, school support and learning opportunities for children who cannot afford them.",
-          "image": ""
+          "id": "4194e3b8-7269-41a2-95cf-228e31d53bba",
+          "heading": "Education for every child",
+          "body": "We believe every child deserves the same chance to learn. We aim to give equal educational opportunities to people from all sections of society, especially children from poor, needy and deserving families, in villages as well as in city neighbourhoods where low-income families live together.",
+          "image": "",
+          "icon": "🎓"
+        },
+        {
+          "id": "0a776caf-6b1c-4a74-9433-91c81fce6009",
+          "heading": "Skills for a self-reliant life",
+          "body": "A skill can change a family's future. We plan vocational training for men and women from weaker sections of society, so they can earn with dignity and depend less on others.",
+          "image": "",
+          "icon": "🛠️"
+        },
+        {
+          "id": "e556fdcb-4db5-4b60-8944-2c98d4f130b8",
+          "heading": "Awareness and social welfare",
+          "body": "Many social problems continue because people do not know how to meet them. We work to spread awareness, and to support art, science, sports, research, charity and the protection of the environment.",
+          "image": "",
+          "icon": "📢"
+        },
+        {
+          "id": "74d0302f-2acb-42d6-ab06-84d910f836d3",
+          "heading": "Every rupee has a purpose",
+          "body": "Every rupee we receive is used only for our charitable objects. No profit or dividend is ever paid to our members, true accounts are kept of all money received and spent, and our accounts are examined by qualified auditors every year.",
+          "image": "",
+          "icon": "🧾"
         }
       ]
     },
@@ -60,15 +84,90 @@
       "menu": true,
       "sections": [
         {
-          "id": "4c294a44-4e85-4e38-8eba-141465893c64",
-          "heading": "Vision",
-          "body": "A society where every poor person has access to medical care and education.",
+          "id": "b1e61acb-e038-40c7-b2bc-0c0d6d8f0d9f",
+          "heading": "Our Vision",
+          "body": "A society in which every person, whatever their means, can get medical care when they are ill, a good education to build their future, and the skills to stand on their own feet with dignity.",
           "image": ""
         },
         {
-          "id": "31012f09-6dbe-402e-be3e-4e35a32ed65b",
-          "heading": "Mission",
-          "body": "Provide medication in poor areas and education too.",
+          "id": "5d7f6b4a-d158-4395-a217-853bf512dea0",
+          "heading": "Our Mission",
+          "body": "• Provide medicines, medical aid and essential support to the needy, especially in poor and underserved areas.\n• Open the doors of education to people from every part of society, with special care for children from poor and deserving families.\n• Train men and women from weaker sections of society in practical skills, so they can earn a living and become self-reliant.\n• Spread awareness about the social problems of our society and encourage people to act.\n• Work together with government bodies, employers, training providers, professional societies and other NGOs.\n• Use every donation honestly and openly, only for the cause it was given for.",
+          "image": ""
+        },
+        {
+          "id": "cf6ed73e-b4cd-4205-9c3b-78afb1b65da3",
+          "heading": "Our objectives",
+          "body": "The Foundation was set up for the following main objects, as written in its Memorandum of Association:\n\n1. To promote education, social welfare, charity, research, art, science, sports, religion and the protection of the environment, applying all income only to these objects.\n2. To provide money and essential things for living and medical aid to the needy, and to spread awareness about social problems.\n3. To give equal opportunities for education to people from all strata of society, especially children from poor, needy and deserving families, through educational outreach in rural and urban areas where low-income groups live.\n4. To set up, run and support schools, colleges and training institutions that teach technical and professional skills, for example computers, accountancy, business management, engineering, medical and foreign languages.\n5. To establish vocational training centres that help men and women of weaker sections of society become self-reliant.",
+          "image": ""
+        },
+        {
+          "id": "ea9e1436-3bf3-4dc5-b546-2eb685088789",
+          "heading": "Our values",
+          "body": "• Compassion and dignity: we help people without making them feel small.\n• Equal opportunity: help goes to those who need it most, whatever their background.\n• Honesty and openness: we keep true accounts and are answerable to our donors and the law.\n• Self-reliance: we prefer to give people the means to stand on their own.\n• Partnership: big problems need many hands, so we work with others.",
+          "image": ""
+        },
+        {
+          "id": "1daecb0a-7a0c-446e-9a3e-dcdc79d568ec",
+          "heading": "Where we work",
+          "body": "Our registered office is in the State of Uttar Pradesh. The objects of the Foundation extend to the whole of India, and the Foundation may open branches across the country as its work grows.",
+          "image": ""
+        },
+        {
+          "id": "51cb912e-93a1-474b-b19e-617121a40423",
+          "heading": "Legal status and our promise to donors",
+          "body": "• Ek Sankalp Foundation is a company limited by shares and not for profit, formed under Section 8 of the Companies Act, 2013.\n• All profit and income, from whatever source, is used only to promote our objects.\n• No dividend, bonus or profit is paid to any member, and members receive no payment except genuine out-of-pocket expenses and reasonable, proper interest or rent.\n• True accounts are kept and are open to inspection by members. They are examined by qualified auditors at least once every year.\n• The Memorandum and Articles of Association cannot be changed without the approval of the Registrar.\n• If the Foundation is ever wound up, what remains is not shared among members. It goes to another organisation with similar objects.\n• The Foundation can merge only with another Section 8 company that has similar objects.",
+          "image": ""
+        }
+      ]
+    },
+    {
+      "id": "71709ec8-87df-48fb-bf3d-c01919e2fe75",
+      "slug": "our-work",
+      "title": "Our Work",
+      "type": "custom",
+      "menu": true,
+      "sections": [
+        {
+          "id": "6ffbae68-e4ae-41fa-a7f6-823875c5d972",
+          "heading": "What we do",
+          "body": "These are the areas in which our Memorandum of Association allows us to work. We grow our programmes step by step, as support and resources allow.",
+          "image": ""
+        },
+        {
+          "id": "746514d3-0db0-4cee-81f5-9d638f5487d5",
+          "heading": "Healthcare and medical aid",
+          "body": "• Money and essential support for living and medical aid to the needy.\n• A special focus on poor and underserved areas.\n• Awareness about health and the social problems that make people ill or keep them from treatment.",
+          "image": ""
+        },
+        {
+          "id": "01431096-3672-477b-a35c-b177b307f58b",
+          "heading": "Education and scholarships",
+          "body": "• Equal educational opportunities for people from all strata of society.\n• Training and support for children from poor, needy and deserving families.\n• Educational outreach in rural areas and in city neighbourhoods where low-income groups live.\n• Schools, colleges, classes, libraries, workshops and hostels, as we are able to set them up or support them.\n• Scholarships, prizes and cash assistance for deserving students.",
+          "image": ""
+        },
+        {
+          "id": "0f40c0cb-67e5-4183-a69c-67bd5635bf3b",
+          "heading": "Skills and vocational training",
+          "body": "• Vocational training centres for men and women of weaker sections of society.\n• Practical courses such as computer hardware and software, accountancy, marketing, human resources, business management, technical and engineering skills, medical training and foreign languages.\n• Bringing together employers, training providers, professional societies and NGOs, so that training leads to real work.\n• Finding trained trainers and experts, and suggesting models for new skill centres to the authorities.",
+          "image": ""
+        },
+        {
+          "id": "9f5914a1-42bc-4e05-bd74-4a9e7c262ea9",
+          "heading": "Awareness and social welfare",
+          "body": "• Campaigns that spread awareness about the problems facing society.\n• Seminars, conferences and fairs on our subjects.\n• Reports, books, magazines and papers that share what we learn.",
+          "image": ""
+        },
+        {
+          "id": "1b938032-17f7-4152-9b93-17146ff09503",
+          "heading": "Art, science, sports and the environment",
+          "body": "• Promoting the study of music, art and science, and honouring writers, speakers, poets and thinkers with prizes and awards.\n• Encouraging sports and research.\n• Protecting the environment, and creating gardens and parks where people can meet and relax.",
+          "image": ""
+        },
+        {
+          "id": "3de70a3f-43c8-4807-a14e-d0cc57ab95b0",
+          "heading": "Working with others",
+          "body": "• We work with the Central, State and local governments and other authorities wherever it helps our objects.\n• We accept grants and donations from public bodies, companies, trusts, foundations and individuals, and use them openly and only for the purpose they were given.\n• We invite volunteers, professionals and other organisations to join us. Please see the Contact page.",
           "image": ""
         }
       ]
@@ -79,7 +178,14 @@
       "title": "About Team",
       "type": "team",
       "menu": true,
-      "sections": [],
+      "sections": [
+        {
+          "id": "42b8064a-3b2a-4bc4-ae20-f91ba95b5264",
+          "heading": "The people behind the Foundation",
+          "body": "Ek Sankalp Foundation is guided by its directors and members. All of them are bound by our Memorandum of Association: no profit is shared among them, and every rupee of income goes to our charitable work.",
+          "image": ""
+        }
+      ],
       "members": [
         {
           "id": "05e9e803-e8a5-45e0-a6af-c39e75aad66f",
@@ -103,7 +209,14 @@
       "title": "Gallery glimps",
       "type": "gallery",
       "menu": true,
-      "sections": []
+      "sections": [
+        {
+          "id": "95cbb498-bd16-478d-916c-b8669b2dbfe3",
+          "heading": "Glimpses of our work",
+          "body": "Photos and videos from our activities, arranged by year and month. Choose a month in the menu to see what happened.",
+          "image": ""
+        }
+      ]
     },
     {
       "id": "318486ff-e4a6-4002-b672-e49a64356b32",
@@ -113,9 +226,9 @@
       "menu": true,
       "sections": [
         {
-          "id": "4e3ea121-379c-46eb-a249-0d3648428f96",
+          "id": "e98ae590-3066-49f4-9d58-28719a19a23e",
           "heading": "Support our work",
-          "body": "Your contribution helps us provide medicines and education. Please use the bank details below.",
+          "body": "Your gift helps us bring medical aid, education and training to people who cannot afford them. Whatever the amount, it goes to our charitable objects and nothing else.\n\nYour gift can help to provide:\n• medicines and medical aid for a family in need\n• books, fees or a scholarship for a child\n• vocational training that helps a man or woman earn a living\n\nOur promise: no profit or dividend is paid to our members, true accounts are kept, and our accounts are audited every year.\n\nHow to give: transfer your contribution to the bank account shown here (the Copy buttons help you avoid typing mistakes). If you would like an acknowledgement, please write to us with your name and the transaction details.",
           "image": ""
         }
       ]
@@ -126,7 +239,14 @@
       "title": "Contact",
       "type": "contact",
       "menu": true,
-      "sections": []
+      "sections": [
+        {
+          "id": "aea6813f-fdcd-4334-b533-14bcdcb369a7",
+          "heading": "We would love to hear from you",
+          "body": "Whether you want to donate, volunteer, work with us, or ask for help, write to us or call. We will get back to you as soon as we can.\n\n• Volunteers: if you can give time or a skill, tell us what you can do.\n• Organisations: employers, training providers, professional societies and other NGOs are welcome to partner with us.\n• People in need: tell us about your situation and we will try to guide you to the right help.",
+          "image": ""
+        }
+      ]
     }
   ],
   "gallery": [
