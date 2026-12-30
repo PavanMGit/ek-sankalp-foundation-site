@@ -22,7 +22,9 @@
         "link": "",
         "date": "2026-12-29T13:19:47.684Z"
       }
-    ]
+    ],
+    "footerAbout": "Ek Sankalp Foundation is a not-for-profit company working to bring medical aid, education and skills training to people who need them most.",
+    "footerLegal": "Ek Sankalp Foundation is a company limited by shares and not for profit, formed under Section 8 of the Companies Act, 2013. Registered office: Uttar Pradesh, India."
   },
   "pages": [
     {
@@ -33,46 +35,203 @@
       "menu": true,
       "sections": [
         {
-          "id": "7ee4c7d0-6bdc-4f68-ad7a-80084fe28718",
+          "id": "147ce035-65b5-4ff1-9e6a-9d5c023012b4",
+          "heading": "What we do",
+          "body": "Care, learning and opportunity for people who need them most.",
+          "image": "",
+          "layout": "title"
+        },
+        {
+          "id": "b3a05d23-59f0-48fe-a337-c324942d19f8",
           "heading": "Who we are",
           "body": "Ek Sankalp Foundation is a not-for-profit company established under Section 8 of the Companies Act, 2013. Our registered office is in Uttar Pradesh and our work is meant for people across India.\n\n\"Ek Sankalp\" means \"one resolve\": a single promise that no one should go without medical care or the chance to learn only because they cannot afford it.",
           "image": "",
           "icon": "❤️"
         },
         {
-          "id": "8be80615-9d5e-4c99-83f4-c13930e7f587",
+          "id": "c1b1c1d1-3ecb-4f27-848c-48f6d34f2de2",
           "heading": "Medical help for those in need",
           "body": "Illness can push a poor family into deeper hardship. We work to provide money and essential support for living and medical aid to the needy sections of society, with a focus on poor and underserved areas where help is hardest to find.",
           "image": "",
           "icon": "🩺"
         },
         {
-          "id": "4194e3b8-7269-41a2-95cf-228e31d53bba",
+          "id": "9fe2a7dd-ae12-4e88-82e1-608212c02f2b",
           "heading": "Education for every child",
           "body": "We believe every child deserves the same chance to learn. We aim to give equal educational opportunities to people from all sections of society, especially children from poor, needy and deserving families, in villages as well as in city neighbourhoods where low-income families live together.",
           "image": "",
           "icon": "🎓"
         },
         {
-          "id": "0a776caf-6b1c-4a74-9433-91c81fce6009",
+          "id": "395a9a47-0774-4d4f-8c68-c8f264ac2cfe",
           "heading": "Skills for a self-reliant life",
           "body": "A skill can change a family's future. We plan vocational training for men and women from weaker sections of society, so they can earn with dignity and depend less on others.",
           "image": "",
           "icon": "🛠️"
         },
         {
-          "id": "e556fdcb-4db5-4b60-8944-2c98d4f130b8",
+          "id": "0bc83547-891b-47d1-8fec-c733c45ad2c8",
           "heading": "Awareness and social welfare",
           "body": "Many social problems continue because people do not know how to meet them. We work to spread awareness, and to support art, science, sports, research, charity and the protection of the environment.",
           "image": "",
           "icon": "📢"
         },
         {
-          "id": "74d0302f-2acb-42d6-ab06-84d910f836d3",
+          "id": "d9082699-aff5-4833-9828-7e76c41654e4",
           "heading": "Every rupee has a purpose",
           "body": "Every rupee we receive is used only for our charitable objects. No profit or dividend is ever paid to our members, true accounts are kept of all money received and spent, and our accounts are examined by qualified auditors every year.",
           "image": "",
           "icon": "🧾"
+        },
+        {
+          "id": "9da46b38-3c68-4f73-9ac1-c91b882e9671",
+          "heading": "Our promise to you",
+          "body": "These commitments are written into our Memorandum of Association.",
+          "image": "",
+          "layout": "title"
+        },
+        {
+          "id": "c42d8e8d-e18a-4440-8f27-8a418616e2ea",
+          "heading": "Not for profit",
+          "body": "A company formed under Section 8 of the Companies Act, 2013, to serve society and not to earn profit.",
+          "image": "",
+          "icon": "🏛️",
+          "layout": "highlight"
+        },
+        {
+          "id": "3de25d32-5a91-4f91-816f-e532fca62c4d",
+          "heading": "Audited every year",
+          "body": "True accounts are kept, open to inspection by members, and examined by qualified auditors every year.",
+          "image": "",
+          "icon": "🔍",
+          "layout": "highlight"
+        },
+        {
+          "id": "cb83dc62-b871-49b5-9edb-6865f8204514",
+          "heading": "No dividends",
+          "body": "No profit, dividend or bonus is ever paid to any member. All income is used for our objects.",
+          "image": "",
+          "icon": "🚫",
+          "layout": "highlight"
+        },
+        {
+          "id": "ceb8742a-4ba0-45b3-8681-0ecea11f239f",
+          "heading": "Across India",
+          "body": "Our registered office is in Uttar Pradesh and our objects extend to the whole of India.",
+          "image": "",
+          "icon": "🗺️",
+          "layout": "highlight"
+        },
+        {
+          "id": "6ca51db5-328d-489a-9183-f82b06d78156",
+          "heading": "Our vision and mission",
+          "body": "What we hope to see, and how we work towards it.",
+          "image": "",
+          "layout": "title"
+        },
+        {
+          "id": "bc202727-2e83-449e-8b15-992a8cdb0b72",
+          "heading": "Our vision",
+          "body": "A society in which every person, whatever their means, can get medical care when they are ill, a good education to build their future, and the skills to stand on their own feet with dignity.",
+          "image": "",
+          "layout": "text"
+        },
+        {
+          "id": "122c06e5-33ba-4353-834e-8e2518f68856",
+          "heading": "Our mission",
+          "body": "• Provide medicines, medical aid and essential support to the needy, especially in poor areas.\n• Open the doors of education to every part of society.\n• Train men and women from weaker sections to become self-reliant.\n• Spread awareness about social problems and encourage people to act.",
+          "image": "",
+          "layout": "text"
+        },
+        {
+          "id": "7c13167d-d577-41b9-ad76-e12c4de4ea26",
+          "heading": "How you can help",
+          "body": "Every kind of support counts.",
+          "image": "",
+          "layout": "title"
+        },
+        {
+          "id": "334b7c9e-19e2-4343-9a7c-530ea6a08f14",
+          "heading": "Donate",
+          "body": "Give through our bank account. Every rupee goes to our charitable objects and nothing else.",
+          "image": "",
+          "layout": "step",
+          "link": "/donation",
+          "linkText": "See bank details"
+        },
+        {
+          "id": "d43d3adb-40c2-4011-b814-84a426d3bd5b",
+          "heading": "Volunteer",
+          "body": "Give your time or a skill: teaching, health support, training, events or office work. Tell us what you can do.",
+          "image": "",
+          "layout": "step",
+          "link": "/contact",
+          "linkText": "Contact us"
+        },
+        {
+          "id": "6275e717-d52b-43fc-8749-a7e2c04a27c9",
+          "heading": "Partner with us",
+          "body": "Employers, training providers, professional societies and other NGOs are welcome to work with us.",
+          "image": "",
+          "layout": "step",
+          "link": "/contact",
+          "linkText": "Write to us"
+        },
+        {
+          "id": "d2a53f50-6aac-41e0-8352-c1efd3c5ab52",
+          "heading": "Spread the word",
+          "body": "Share our work with your family and friends. Awareness is the first step towards change.",
+          "image": "",
+          "layout": "step"
+        },
+        {
+          "id": "8bb3ad98-acdd-47d9-aa14-bfb4e095ae87",
+          "heading": "Questions people ask",
+          "body": "Short answers about who we are and how we work.",
+          "image": "",
+          "layout": "title"
+        },
+        {
+          "id": "27f7b921-73ef-4e31-9711-3874d2331d9d",
+          "heading": "What kind of organisation is Ek Sankalp Foundation?",
+          "body": "We are a not-for-profit company formed under Section 8 of the Companies Act, 2013, with our registered office in Uttar Pradesh.",
+          "image": "",
+          "layout": "faq"
+        },
+        {
+          "id": "f7b395c6-c69e-409e-ad7f-1b968ebb207e",
+          "heading": "How is my donation used?",
+          "body": "All our income and property are used only for our charitable objects: medical aid, education, skills training and awareness. No profit or dividend is paid to our members, and our accounts are audited every year.",
+          "image": "",
+          "layout": "faq"
+        },
+        {
+          "id": "684b16a7-4e46-4e54-96e4-a2cb50f87326",
+          "heading": "Where do you work?",
+          "body": "Our registered office is in Uttar Pradesh and our objects extend to the whole of India. We focus first on poor and underserved areas.",
+          "image": "",
+          "layout": "faq"
+        },
+        {
+          "id": "0aae4a2f-d31d-4b72-aba2-5b65a12b28ba",
+          "heading": "Who can receive help?",
+          "body": "Our help is meant for the needy sections of society, especially poor and deserving families. If you need help, please write to us from the Contact page and describe your situation.",
+          "image": "",
+          "layout": "faq"
+        },
+        {
+          "id": "270020aa-a763-4bc4-a25a-6f9bd92afd20",
+          "heading": "Can I volunteer or partner with you?",
+          "body": "Yes. We welcome volunteers, professionals, employers, training providers and other NGOs. Please write to us from the Contact page.",
+          "image": "",
+          "layout": "faq"
+        },
+        {
+          "id": "3bbe39c0-fd2e-4181-a6b6-afba90969a10",
+          "heading": "How can I donate?",
+          "body": "Transfer your contribution to the bank account shown on the Donation page. If you would like an acknowledgement, please write to us with your name and the transaction details.",
+          "image": "",
+          "layout": "faq"
         }
       ]
     },
