@@ -420,62 +420,7 @@
     {
       "id": "13850aba-d5f7-4ef3-9190-9a0c3debd5a8",
       "name": "2026",
-      "months": [
-        {
-          "id": "9d1cae5c-765d-4f0c-8399-98bb4c88cbd6",
-          "name": "October",
-          "items": [
-            {
-              "id": "eeffa702-530f-4cc3-9bfc-f0ac8dd53b5c",
-              "type": "image",
-              "url": "/uploads/429dc37b-3da9-481c-a972-79bef2f9dc82.png",
-              "caption": ""
-            },
-            {
-              "id": "1ce3f7b2-9dd9-41ab-9642-c6e32ad5ed08",
-              "type": "image",
-              "url": "/uploads/de62134d-9121-4b25-8dba-87bff101f0d8.webp",
-              "caption": ""
-            },
-            {
-              "id": "6a1cda88-a930-4c37-8c3e-e934df62756a",
-              "type": "image",
-              "url": "/uploads/24f647a0-3aa7-4501-aba1-331890391338.png",
-              "caption": ""
-            }
-          ]
-        },
-        {
-          "id": "96df0ff1-bf8f-4b72-8b67-d4310df69ffe",
-          "name": "November",
-          "items": [
-            {
-              "id": "0193ea11-fd75-4250-b5ce-488df225c3f5",
-              "type": "image",
-              "url": "/uploads/b6a87040-f5e1-4540-bff1-1c2e2f569849.jpg",
-              "caption": ""
-            },
-            {
-              "id": "f7be47fe-c58b-4e4f-88e4-71cb37cc75fb",
-              "type": "image",
-              "url": "/uploads/383dfb14-1829-4d03-b61c-f75326f1cd42.jpg",
-              "caption": ""
-            },
-            {
-              "id": "4377de53-d2c3-496d-a064-1f9e3d6b18a8",
-              "type": "image",
-              "url": "/uploads/e3207bc4-ac16-42da-ae15-fe4df6123070.jpg",
-              "caption": ""
-            },
-            {
-              "id": "a3861ee6-f222-4c76-b9ab-490cd5312747",
-              "type": "image",
-              "url": "/uploads/50704eb2-7ba6-4520-bddc-9e7d6b3fb002.jpg",
-              "caption": ""
-            }
-          ]
-        }
-      ]
+      "months": []
     },
     {
       "id": "b0d078e2-76c8-4c8c-93f8-9ea4a4abc650",
@@ -483,18 +428,60 @@
       "months": [
         {
           "id": "80f17a72-75f2-4160-9eb5-92e6e137bf6e",
-          "name": "December",
+          "name": "October",
           "items": [
             {
-              "id": "5131728d-9f02-4582-9555-98bfe28231cc",
+              "id": "fdad967b-cc27-4ca1-9f7c-a5ba3f339999",
               "type": "image",
-              "url": "/uploads/ac05d870-d580-48ca-b6ec-c0d130c92c75.jpg",
+              "url": "/uploads/b3ff7d52-e063-4f4a-ab06-6ec8653aeb9e.jpg",
               "caption": ""
             },
             {
-              "id": "073214f0-3b3d-4111-b941-2fded8b162c0",
+              "id": "0d76e0b9-13f0-4d73-800e-2ea5b7842e4f",
               "type": "image",
-              "url": "/uploads/004b263a-b6e1-4283-a393-e4b1884198be.jpg",
+              "url": "/uploads/4951e4a2-2ad5-4f48-a5ac-db7943e01752.jpg",
+              "caption": ""
+            },
+            {
+              "id": "3fe3f592-e425-4911-801e-2d296563cb9a",
+              "type": "image",
+              "url": "/uploads/0a9aa872-2053-4fbc-a017-b5aae364cdf4.jpg",
+              "caption": ""
+            },
+            {
+              "id": "863467a6-222c-4f0d-ab87-2301b2cda585",
+              "type": "image",
+              "url": "/uploads/bdb5b9fe-54f9-4280-998c-7fb659e8fdaf.jpg",
+              "caption": ""
+            },
+            {
+              "id": "d41df97e-7b94-4b63-80da-9c93cda9a2ed",
+              "type": "image",
+              "url": "/uploads/fecda912-6af0-4f35-906a-b073dd384e48.jpg",
+              "caption": ""
+            },
+            {
+              "id": "ee35dde9-9f8e-4259-a3f2-b459fc81988e",
+              "type": "image",
+              "url": "/uploads/4ed4a4e7-e993-4980-b0ba-8e5aba51e307.jpg",
+              "caption": ""
+            },
+            {
+              "id": "0ba11a9e-6208-4b46-ae90-c9516d12126a",
+              "type": "image",
+              "url": "/uploads/054b921c-c527-494e-9168-29c9d8b88420.jpg",
+              "caption": ""
+            },
+            {
+              "id": "5dc426af-60e9-4d7c-97cf-4c35670e4eca",
+              "type": "image",
+              "url": "/uploads/3692d7de-bb0f-4928-a2e0-8840e687c06a.jpg",
+              "caption": ""
+            },
+            {
+              "id": "e7c8f244-434e-4def-844f-7e77dc984a34",
+              "type": "image",
+              "url": "/uploads/8a12b32a-c6c2-405d-a8fe-4220df37130c.jpg",
               "caption": ""
             }
           ]
